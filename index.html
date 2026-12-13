@@ -32,6 +32,70 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 <style>
+/* iOS Award-Winning App Styling Enhancements */
+:root {
+  --app-radius: 20px;
+  --card-blur: blur(20px);
+  --apple-ease: cubic-bezier(0.25, 1, 0.5, 1);
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.011em;
+}
+.card {
+  border-radius: var(--app-radius) !important;
+  transition: transform 0.25s var(--apple-ease), box-shadow 0.25s var(--apple-ease) !important;
+}
+.card:active {
+  transform: scale(0.985);
+}
+.card .photo {
+  border-radius: var(--app-radius) var(--app-radius) 0 0;
+  overflow: hidden;
+}
+.card .photo img {
+  transition: transform 0.6s var(--apple-ease);
+}
+.card:hover .photo img {
+  transform: scale(1.03);
+}
+.bar {
+  background: color-mix(in srgb, var(--paper) 82%, transparent) !important;
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+.pill {
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s var(--apple-ease) !important;
+}
+.pill.on {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12) !important;
+}
+.daytab {
+  border-radius: 14px !important;
+  transition: all 0.25s var(--apple-ease) !important;
+}
+.daytab.on {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
+}
+.act {
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  transition: transform 0.15s ease, background 0.15s ease !important;
+}
+.act:active {
+  transform: scale(0.95);
+}
+.react-chip {
+  border-radius: 999px !important;
+  transition: all 0.2s var(--apple-ease) !important;
+}
+.react-chip:active {
+  transform: scale(0.92);
+}
+
 :root{
   --paper:#f6f3ee; --card:#fffdfa; --ink:#141210; --muted:#6d655c; --line:#e3ddd3;
   --accent:#c1440e; --accent-soft:#f7e6de; --gold:#a9832c;
@@ -652,7 +716,7 @@ function renderTabs(){
   const days = DATA.days;
   const el = document.getElementById('daytabs');
   const mk = (id,label,date,dow,on) => `<button class="daytab${on?' on':''}" data-day="${id}">${label}<small>${date} ${dow}</small></button>`;
-  el.innerHTML = mk('all','All 9 days','','', state.day==='all') +
+  el.innerHTML = mk('all','All 10 days','','', state.day==='all') +
     days.map(d => mk(d.id, d.n, d.date, d.dow, state.day===d.id)).join('');
   el.querySelectorAll('[data-day]').forEach(b => b.onclick = () => {
     state.day = b.dataset.day; renderTabs(); renderMain();

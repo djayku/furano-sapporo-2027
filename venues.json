@@ -1,16 +1,16 @@
 {
   "trip": {
-    "title": "Straight-to-Furano",
-    "subtitle": "5-night single base, outlet and Sapporo finale",
-    "dates": "27 March - 4 April 2027",
+    "title": "Hokkaido & Taipei Odyssey",
+    "subtitle": "10-Day Family Expedition · Furano Alpine, Sapporo Urban & Taipei Layover",
+    "dates": "27 March - 5 April 2027",
     "family": "2 adults + 3 kids (11, 8, 6)",
     "hero": [
       {
         "label": "Days",
-        "value": "9"
+        "value": "10"
       },
       {
-        "label": "Ski days",
+        "label": "Ski Days",
         "value": "3"
       },
       {
@@ -18,8 +18,16 @@
         "value": "3"
       },
       {
-        "label": "Furano nights",
-        "value": "5"
+        "label": "Furano Base",
+        "value": "5 Nts"
+      },
+      {
+        "label": "Sapporo Base",
+        "value": "2 Nts"
+      },
+      {
+        "label": "Taipei Stays",
+        "value": "2 Nts"
       }
     ],
     "windows": [
@@ -1608,114 +1616,225 @@
       "n": "Day 8",
       "date": "Apr 4",
       "dow": "Sun",
-      "place": "Sapporo to Hong Kong",
+      "place": "Sapporo to Taipei",
       "tz": "JST",
-      "title": "Homeward Bound — Airport Express, Hokkaido Sweets & Evening Flight",
-      "note": "Board the rapid train to New Chitose for the ultimate Japanese airport farewell: fresh ROYCE’ chocolates, warm Press Butter Sand, and piping hot bowls in the Hokkaido Ramen Dojo before boarding BR115 across the East China Sea.",
+      "title": "Across the Sea to Taipei — Airport Express & Evening Flight",
+      "note": "Bid farewell to Sapporo on the 12:00 Airport Express. Stock up on fresh ROYCE’ chocolates and warm Press Butter Sand in the domestic terminal before boarding BR115 across the East China Sea. Touch down in Taipei T2 at 19:15, collect baggage, clear immigration, and settle into your downtown hotel for an evening street feast.",
       "items": [
         {
-          "id": "d8-express",
+          "id": "d8-train",
           "time": "12:00",
-          "name": "JR Rapid Airport Express - Sapporo to New Chitose",
-          "jp": "快速エアポート",
+          "name": "JR Rapid Airport Express — Sapporo to New Chitose",
+          "jp": "JR快速エアポート",
           "photos": [
-            "JR Sapporo Station",
-            "Japanese train station platform",
-            "airport express train Japan"
+            "JR Sapporo Station"
           ],
-          "maps": "Sapporo Station",
+          "maps": "JR Sapporo Station",
           "cats": [
             "logistics"
           ],
-          "drive": "36 min train",
-          "kid": 3,
-          "tabelog": null,
+          "zones": [
+            "parking-transit",
+            "sapporo-outlet"
+          ],
+          "drive": "36 min",
+          "kid": 4,
           "tier": "¥¥",
-          "duration": "12:00-12:36",
-          "why": "36 minutes door to door. Reserve the u-seats - the unreserved carriages are standing room with three kids and luggage.",
-          "tip": "Reserve the u-seats (reserved seating) when you buy. Board at Sapporo Station, not a suburban stop. The train is on time to the minute.",
-          "hours": "Runs every 15 min; reserve u-seats",
-          "flags": [
-            "Reserve u-seats - unreserved is standing room with luggage"
-          ]
+          "duration": "36 min",
+          "why": "Fastest, smoothest link to the airport with reserved u-seats for luggage and children.",
+          "tip": "Book u-seat car 4 in advance. Luggage racks fill quickly on ordinary cars.",
+          "parking_note": "Drop train at CTS B1F station with direct elevator access to Domestic Terminal.",
+          "hours": "Every 12 min"
         },
         {
-          "id": "d8-royce",
+          "id": "d8-sweets",
           "time": "13:00",
-          "name": "ROYCE' and Press Butter Sand - Domestic Terminal",
-          "jp": "ロイズ",
+          "name": "ROYCE’ Chocolate World & Press Butter Sand — Domestic 3F",
+          "jp": "ロイズチョコレートワールド",
           "photos": [
-            "Royce chocolate",
-            "Japanese souvenir sweets",
-            "chocolate gift box Japan"
+            "Royce chocolate"
           ],
-          "maps": "New Chitose Airport Domestic Terminal",
+          "maps": "Royce Chocolate World New Chitose Airport",
           "cats": [
             "shopping"
           ],
-          "drive": "Inside the terminal",
-          "kid": 4,
-          "tabelog": null,
+          "zones": [
+            "sapporo-outlet"
+          ],
+          "kid": 5,
           "tier": "¥¥",
-          "duration": "30 min",
-          "why": "The two souvenirs that actually travel well, bought airside at the Domestic Terminal where the range is best.",
-          "tip": "ROYCE' potato chocolate needs the cold pack - ask for it. Press Butter Sand is the one your wife will want. Buy before you cross to the International Terminal, the range is thinner there.",
-          "hours": "Domestic Terminal shops 08:00-20:00",
-          "flags": [
-            "Buy here, not in the International Terminal - the range is thinner"
-          ]
+          "duration": "1h",
+          "why": "A working miniature chocolate factory with freshly piped pastries and baked butter sand you cannot buy airside.",
+          "tip": "Buy fresh baked sweets in Domestic before walking to International T2.",
+          "hours": "08:00 - 19:00"
         },
         {
-          "id": "d8-transfer",
-          "time": "13:30",
-          "name": "Transfer to International Terminal",
-          "jp": "新千歳空港 国際線",
+          "id": "d8-flight",
+          "time": "16:15",
+          "name": "EVA Air BR115 — New Chitose to Taipei Taoyuan",
+          "jp": "エバー航空 BR115",
           "photos": [
-            "New Chitose Airport interior",
-            "airport terminal shuttle",
-            "airport departure hall"
+            "EVA Air Boeing 777"
           ],
           "maps": "New Chitose Airport International Terminal",
           "cats": [
             "logistics"
           ],
-          "drive": "Shuttle bus 10 min",
-          "kid": 2,
-          "tabelog": null,
-          "tier": "¥",
-          "duration": "13:30-14:00",
-          "why": "A 2h 45m buffer before the 16:15 flight. Enough for the shuttle, the bag drop and a calm immigration queue.",
-          "tip": "The Domestic and International terminals are separate buildings - take the free shuttle bus, do not walk it with luggage. Check in for BR115 as soon as you arrive.",
-          "hours": "Shuttle bus every 10-15 min",
-          "flags": [
-            "Separate buildings - take the free shuttle, do not walk"
-          ]
+          "zones": [
+            "parking-transit",
+            "taipei-stopover"
+          ],
+          "tier": "¥¥¥",
+          "duration": "4h",
+          "why": "Direct flight to Taipei T2. Lands 19:15 local time.",
+          "tip": "Pre-order kids meals. Bags NOT through-checked — claim at T2 baggage carousel.",
+          "hours": "Departs 16:15"
         },
         {
-          "id": "d8-flight",
-          "time": "16:15",
-          "name": "EVA Air BR115 - New Chitose to Hong Kong",
-          "jp": "エバー航空 BR115",
+          "id": "d8-taipei-in",
+          "time": "19:45",
+          "name": "Taipei Arrival, Immigration & Hotel Check-in",
+          "jp": "台北市區酒店入住",
           "photos": [
-            "EVA Air Boeing 777",
-            "EVA Air airplane",
-            "airplane window clouds"
+            "Taiwan Taoyuan International Airport"
           ],
-          "maps": "New Chitose Airport",
+          "maps": "Taoyuan International Airport Terminal 2",
           "cats": [
             "logistics"
           ],
-          "drive": null,
-          "kid": 2,
-          "tabelog": null,
+          "zones": [
+            "taipei-stopover",
+            "parking-transit"
+          ],
           "tier": "¥¥",
-          "duration": "16:15-22:00",
-          "why": "Home. Four hours forty, and you land in Hong Kong the same evening.",
-          "tip": "Pre-order the kids' meals when you check in - EVA's special meals have to be requested ahead. Ask for the aisle seats together.",
-          "hours": "Departs CTS 16:15, arrives HKG 22:00",
-          "flags": [
-            "Pre-order kids' meals at check-in"
-          ]
+          "duration": "1h 30m",
+          "why": "Enter Taiwan on your multiple-entry permit and head into town for a good night’s rest.",
+          "tip": "Have TWAC online arrival cards submitted within 3 days prior. Take Airport MRT express or family taxi straight to hotel.",
+          "hours": "24 Hours"
+        }
+      ]
+    },
+    {
+      "id": "day9",
+      "n": "Day 9",
+      "date": "Apr 5",
+      "dow": "Mon",
+      "place": "Taipei to Hong Kong",
+      "tz": "CST",
+      "title": "The Grand Finale — Taipei City Sights & Evening Flight Home",
+      "note": "A full vibrant morning and afternoon in Taipei. Explore Chiang Kai-shek Memorial Hall or ascend Taipei 101, feast on Michelin-recommended xiaolongbao at Din Tai Fung, pick up SunnyHills pineapple cakes, then catch the Airport MRT to T2 for your evening flight back to Hong Kong.",
+      "items": [
+        {
+          "id": "d9-breakfast",
+          "time": "09:00",
+          "name": "Yong He Soy Milk King or Fu Hang Soy Milk",
+          "jp": "阜杭豆漿 / 永和豆漿",
+          "photos": [
+            "Taiwan Taoyuan International Airport"
+          ],
+          "maps": "Fu Hang Soy Milk Taipei",
+          "cats": [
+            "food"
+          ],
+          "zones": [
+            "taipei-stopover"
+          ],
+          "kid": 4,
+          "tier": "¥",
+          "duration": "1h",
+          "why": "Classic Taiwanese breakfast: piping hot thick shaobing with egg, youtiao, and savoury soy milk broth.",
+          "tip": "If Fu Hang queues are long, your hotel concierge or local neighborhood stall is just as comforting for the kids.",
+          "hours": "05:30 - 12:30. Closed Mon for Fu Hang (use Yong He on Mon)"
+        },
+        {
+          "id": "d9-city",
+          "time": "10:30",
+          "name": "Taipei 101 Observatory or Chiang Kai-shek Memorial Hall",
+          "jp": "台北101觀景台 / 中正紀念堂",
+          "photos": [
+            "Dihua Street Taipei"
+          ],
+          "maps": "Taipei 101 Observatory",
+          "cats": [
+            "shopping"
+          ],
+          "zones": [
+            "taipei-stopover"
+          ],
+          "kid": 5,
+          "tier": "¥¥",
+          "duration": "2h",
+          "why": "Spectacular views from one of the world's tallest buildings or open plaza grounds for the kids to stretch.",
+          "tip": "Book Taipei 101 timed entry online to skip ticket queue. Kids love the damper baby exhibition.",
+          "hours": "10:00 - 21:00"
+        },
+        {
+          "id": "d9-lunch",
+          "time": "12:30",
+          "name": "Din Tai Fung 101 or Mitsui Japanese Seafood",
+          "jp": "鼎泰豐 台北101店",
+          "photos": [
+            "Japanese restaurant interior counter"
+          ],
+          "maps": "Din Tai Fung Taipei 101 Store",
+          "cats": [
+            "food"
+          ],
+          "zones": [
+            "taipei-stopover"
+          ],
+          "kid": 5,
+          "tier": "¥¥",
+          "duration": "1h 30m",
+          "why": "World-famous 18-fold soup dumplings, shrimp fried rice, and chocolate xiaolongbao for the kids.",
+          "tip": "Take a number on the app early, browse the mall while waiting.",
+          "hours": "11:00 - 20:30"
+        },
+        {
+          "id": "d9-mrt",
+          "time": "15:30",
+          "name": "Taoyuan Airport MRT Express — Taipei Main to TPE T2",
+          "jp": "桃園機場捷運 直達車",
+          "photos": [
+            "Taiwan Taoyuan International Airport"
+          ],
+          "maps": "Taipei Main Station Airport MRT",
+          "cats": [
+            "logistics"
+          ],
+          "zones": [
+            "taipei-stopover",
+            "parking-transit"
+          ],
+          "drive": "35 min",
+          "kid": 4,
+          "tier": "¥",
+          "duration": "40 min",
+          "why": "Direct Purple Express train from Taipei Main to Terminal 2 in exactly 35 minutes.",
+          "tip": "In-town check-in available at Taipei Main Station A1 for EVA Air if you want to drop bags early.",
+          "hours": "Departs every 15 min"
+        },
+        {
+          "id": "d9-flight",
+          "time": "19:00",
+          "name": "EVA Air BR809 — Taipei T2 to Hong Kong T1",
+          "jp": "エバー航空 BR809",
+          "photos": [
+            "EVA Air Boeing 777"
+          ],
+          "maps": "Taoyuan International Airport Terminal 2",
+          "cats": [
+            "logistics"
+          ],
+          "zones": [
+            "taipei-stopover",
+            "parking-transit"
+          ],
+          "tier": "¥¥¥",
+          "duration": "1h 45m",
+          "why": "Final flight home. Arrives Hong Kong 20:45 HKT, perfectly in time for school return.",
+          "tip": "Duty free souvenir run at T2 gate area. Kids meals served shortly after takeoff.",
+          "hours": "Departs 19:00"
         }
       ]
     }
