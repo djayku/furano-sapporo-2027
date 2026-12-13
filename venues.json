@@ -348,8 +348,8 @@
       "dow": "Sat",
       "place": "Taipei",
       "tz": "HKT",
-      "title": "Land in Taipei, 22h layover, Ningxia night market",
-      "note": "BR892 lands 12:00 at TPE T2. You collect bags and clear immigration, so this is a Taipei day, not a wait. Bag storage at the airport if you want the hands free.",
+      "title": "The Gateway Layover — Taipei Night Markets & Steaming Broth",
+      "note": "A 22-hour interlude between flights transforms a layover into an adventure. Beyond the airport concourse lies Taipei’s pulsing night food culture: Ningxia Night Market awaits under hanging lanterns with sizzling oyster omelettes, braised pork over steamed rice, and fresh taro balls.",
       "items": [
         {
           "id": "d0-flight",
@@ -492,8 +492,8 @@
       "dow": "Sun",
       "place": "New Chitose to Furano",
       "tz": "JST",
-      "title": "Land at New Chitose, drive straight to Furano",
-      "note": "BR116 lands 15:00. Pick up the minivan at the off-site depot and go straight to Furano - 2h 15m on the Doto Expressway. Do it in daylight and you arrive in time for a proper dinner.",
+      "title": "North to the Snow Country — New Chitose to the Valley of Furano",
+      "note": "Touch down in Hokkaido, collect the 4WD minivan, and cut east along the snow-banked Doto Expressway before dusk. You climb out of the coastal plains into the quiet basin of Furano, framed by the darkened Tokachi volcanic range, arriving in time for sizzling lamb over hot charcoal at Kumagera.",
       "items": [
         {
           "id": "d1-flight",
@@ -636,8 +636,8 @@
       "dow": "Mon",
       "place": "Furano",
       "tz": "JST",
-      "title": "Easy acclimatisation, gear fitting and Furano crafts",
-      "note": "No skiing today. Fit the rentals, stock the kitchen, then give the kids the cheese workshop and your wife the forest craft cabins. Monday is the quietest day in Furano.",
+      "title": "Mountain Acclimatisation — Valley Crafts, Fresh Cheese & Forest Cabins",
+      "note": "A gentle, slow-paced transition day before the boots click in. Morning brings artisan ski fitting at ATOMIC Salomon Station; midday delivers hands-on butter and mascarpone workshops for the kids at Furano Cheese Factory; afternoon drifts through the snow-dusted timber trails of Ningle Terrace.",
       "items": [
         {
           "id": "d2-rental",
@@ -786,8 +786,8 @@
       "dow": "Tue",
       "place": "Furano",
       "tz": "JST",
-      "title": "Ski day 1, Pandaruman day 1, onsen number 1",
-      "note": "Furano Zone only - Kitanomine closed 21 March. Spring hours 09:00-16:00, and the corduroy at 09:00 is the whole point. Your wife does not ski: this is her forest-coffee and craft-cabin day.",
+      "title": "First Tracks & Forest Cabins — Pandaruman Slopes and Rotenburo Steam",
+      "note": "Furano Zone opens with crisp corduroy groomers against panoramic valley views. While the kids master their first turns on the gentle magic carpet with Pandaruman, Nikki discovers tranquil forest coffee at Mori no Tokei (hand-grinding beans by the hearth). The family reconvenes at Shisai-no-Yu to soak beneath falling snow.",
       "items": [
         {
           "id": "d3-ski",
@@ -814,7 +814,8 @@
           "flags": [
             "Furano Zone ONLY - Kitanomine closes 21 March",
             "Kids free - adults ¥6,000 spring member rate"
-          ]
+          ],
+          "non_ski_note": "While Jay and the kids carve morning corduroy, Nikki takes a serene 10-minute stroll to Mori no Tokei forest cafe to hand-grind specialty coffee beans by the fireplace."
         },
         {
           "id": "d3-pandaruman",
@@ -959,8 +960,8 @@
       "dow": "Wed",
       "place": "Furano to Biei",
       "tz": "JST",
-      "title": "Ski day 2, Pandaruman day 2, Biei onsen and the Blue Pond",
-      "note": "Last day of Pandaruman before the seasonal close. Your wife drives north to Biei for the hilltop sweets and the gorge onsen, and everyone meets at the Blue Pond at dusk. Kumagera is closed Wednesday - sennari shabu-shabu is the plan.",
+      "title": "The Volcanic Springs of Biei — Blue Pond Illumination & Shabu-Shabu",
+      "note": "Graduating to higher lifts in the morning, followed by a scenic winter drive north through the rolling hills of Biei. Soak in the mineral-rich geothermal waters of Shirogane Onsen, stand before the mystical illuminated snowscape of the Blue Pond at 18:00, and gather around simmering shabu-shabu at Sennari.",
       "items": [
         {
           "id": "d4-ski",
@@ -986,7 +987,8 @@
           "hours": "Furano Zone 09:00-16:00",
           "flags": [
             "Furano Zone ONLY - Kitanomine closed 21 March"
-          ]
+          ],
+          "non_ski_note": "Nikki drives north through Biei's scenic snowy hills, stopping for grape liqueur chocolates and hilltop vineyard views before meeting everyone at Shirogane Onsen."
         },
         {
           "id": "d4-pandaruman",
@@ -1157,8 +1159,8 @@
       "dow": "Thu",
       "place": "Furano",
       "tz": "JST",
-      "title": "Family graduation run, return the rentals, onsen number 3",
-      "note": "The whole family skis together on the wide groomers. Rentals back by 15:00. Your wife has the morning at the Prince spa or the Furano pottery studios, and everyone finishes at La Terre.",
+      "title": "The Graduation Run — Final Corduroy & The Waters of La Terre",
+      "note": "A triumphant final day on skis: the whole family carves together down Furano’s wide, sunny beginner trails. Afternoon is carved out for thermal relaxation at Furano La Terre’s dual-temperature rotenburo overlooking the snow-covered peaks, celebrating ski graduation with bowls of steaming Furano miso ramen.",
       "items": [
         {
           "id": "d5-ski",
@@ -1184,7 +1186,8 @@
           "hours": "Furano Zone 09:00-16:00",
           "flags": [
             "Rentals due back 15:00 - leave the mountain by 14:30"
-          ]
+          ],
+          "non_ski_note": "Nikki spends a quiet morning at Shin Furano Prince Hotel's day spa or browsing local artisan ceramics at the Furano pottery studios."
         },
         {
           "id": "d5-wife-spa",
@@ -1300,8 +1303,8 @@
       "dow": "Fri",
       "place": "Furano to Sapporo",
       "tz": "JST",
-      "title": "Outlet shopping, drop the car, two nights in Sapporo",
-      "note": "2h 15m to the outlet mall, shop and eat, then 30 minutes into central Sapporo to hand the car back before 19:00. Dropping it here saves two rental days and all the city parking.",
+      "title": "Descending to the Capital — Outlet Hauls & Sapporo Soup Curry",
+      "note": "Depart the quiet alpine valleys and trace the expressway toward Hokkaido’s bustling capital. Stop for tax-free winter gear at Mitsui Outlet Park, glide into central Odori to return the car before 19:00, and dive down into the cellar of GARAKU for legendary aromatic soup curry.",
       "items": [
         {
           "id": "d6-drive",
@@ -1451,8 +1454,8 @@
       "dow": "Sat",
       "place": "Sapporo",
       "tz": "JST",
-      "title": "Sapporo city sights, seafood market and shopping",
-      "note": "A full city day with no car. Chocolate factory in the morning, crab at the market for lunch, the covered arcade in the afternoon, and the night view before the farewell dinner.",
+      "title": "The Sights of Sapporo — Sweet Factories, Seafood Stalls & City Lights",
+      "note": "A relaxed walking day through the heart of the northern metropolis. From the whimsical chocolate galleries of Shiroi Koibito Park to king crab donburi bowls sliced fresh at Nijo Market and the neon glow of Tanukikoji arcade, capped by a 360-degree panorama over twinkling snow from JR Tower T38.",
       "items": [
         {
           "id": "d7-koibito",
@@ -1607,8 +1610,8 @@
       "dow": "Sun",
       "place": "Sapporo to Hong Kong",
       "tz": "JST",
-      "title": "Airport Express, butter sand, and home",
-      "note": "12:00 Airport Express from Sapporo Station, 36 minutes to New Chitose. Souvenirs in the Domestic Terminal, then across to International by 13:30 for the 16:15 flight.",
+      "title": "Homeward Bound — Airport Express, Hokkaido Sweets & Evening Flight",
+      "note": "Board the rapid train to New Chitose for the ultimate Japanese airport farewell: fresh ROYCE’ chocolates, warm Press Butter Sand, and piping hot bowls in the Hokkaido Ramen Dojo before boarding BR115 across the East China Sea.",
       "items": [
         {
           "id": "d8-express",
